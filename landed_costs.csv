@@ -1,0 +1,9 @@
+sku,description,supplier_cost,freight_per_unit,duty_pct,handling_pct,competitor_price,target_margin_pct
+SKU-2001,Nitrile exam gloves box/100,3.85,0.32,0.05,0.02,6.40,0.25
+SKU-2002,Sterile gauze pads 4x4 box/50,4.10,0.38,0.05,0.02,6.95,0.25
+SKU-2003,Adhesive dressings box/100,2.60,0.24,0.05,0.02,4.30,0.25
+SKU-2004,Single-use tourniquet box/25,9.40,0.65,0.05,0.02,15.20,0.28
+SKU-2005,Fingertip pulse oximeter,11.80,0.95,0.08,0.03,19.50,0.32
+SKU-2006,Reusable blood pressure cuff,6.75,0.70,0.08,0.03,12.40,0.35
+SKU-2007,Examination table paper roll,1.95,0.18,0.05,0.02,3.10,0.22
+SKU-2008,Disposable face mask box/50,1.70,0.15,0.05,0.02,2.60,0.20
